@@ -8,8 +8,8 @@ window.PORTFOLIO_DATA = {
     domain: "dataanalyticshub.cv",
     website: "https://dataanalyticshub.cv",
     tagline: "Data Analyst | SQL · Power BI · Python · Excel",
-    email: "abdullaraza96@gmail.com",
-    phone: "+91-9771303958",
+    email: "info@dataanalyticshub.cv",
+
     location: "Bengaluru, Karnataka",
     linkedin: "https://www.linkedin.com/in/abdulla-raza-0b84191ba",
     github: "https://github.com/abdullaraza96-tech",
