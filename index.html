@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dataanalyticshub.cv — Abdulla Raza | Data Analyst (SQL · Power BI · Python · Excel)</title>
+  <meta
+    name="description"
+    content="Abdulla Raza (dataanalyticshub.cv) — Data Analyst in Bengaluru skilled in SQL, Power BI, Python, Excel, and Statistics."
+  />
+  <link rel="canonical" href="https://dataanalyticshub.cv/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll progress hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Minimal floating editorial header -->
+  <header class="site-header" id="siteHeader">
+    <a href="#hero" class="brand-mark" id="brandMark">raza.</a>
+
+    <nav class="nav-pill" aria-label="Primary Navigation">
+      <a href="#about" class="nav-link" data-section="about">About</a>
+      <a href="#work" class="nav-link" data-section="work">Projects</a>
+      <a href="#labs" class="nav-link" data-section="labs">Labs</a>
+      <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+      <a href="#journey" class="nav-link" data-section="journey">Journey</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="notif-bell-btn" id="notifBellBtn" type="button" aria-label="Notifications and Followers">
+        <span class="bell-icon" aria-hidden="true">🔔</span>
+        <span class="notif-badge" id="notifBadge" hidden>0</span>
+      </button>
+      <button class="follow-pill-btn" id="followBtn" type="button">
+        <span id="followBtnLabel">+ Follow</span>
+        <span class="follow-count-chip" id="followerCountChip">0</span>
+      </button>
+      <button class="header-add-btn" id="headerAddProjectBtn" type="button" title="Add a new project to your portfolio">
+        + Add Project
+      </button>
+      <button class="status-cta" id="openContactBtn" type="button">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span class="status-cta-text">Hire / Contact</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="hero-ambient-glow" aria-hidden="true"></div>
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+
+      <!-- Horizontal scroll-sweep banner behind portrait -->
+      <div class="hero-marquee-track" aria-hidden="true" id="heroMarquee">
+        <span>SQL · POWER BI · PYTHON · EXCEL · ABDULLA RAZA · DATA ANALYST ·&nbsp;</span>
+        <span>SQL · POWER BI · PYTHON · EXCEL · ABDULLA RAZA · DATA ANALYST ·&nbsp;</span>
+      </div>
+
+      <div class="hero-stage">
+        <!-- Floating left Rapido KPI glass card -->
+        <article class="hero-float-card card-left" data-depth="0.22" id="heroCardLeft">
+          <div class="card-micro">RAPIDO ANALYTICS</div>
+          <div class="card-kpi">₹50<span>K</span></div>
+          <div class="mini-bars" aria-hidden="true">
+            <span style="--h: 44%"></span>
+            <span style="--h: 62%"></span>
+            <span style="--h: 55%"></span>
+            <span style="--h: 78%"></span>
+            <span style="--h: 92%"></span>
+            <span style="--h: 100%"></span>
+          </div>
+          <p class="card-sub">3-page Power BI suite · 42% cancellation rate flagged</p>
+        </article>
+
+        <!-- Center Editorial Portrait -->
+        <div class="hero-portrait-wrap" id="heroPortraitWrap">
+          <div class="portrait-halo" aria-hidden="true"></div>
+          <img
+            src="assets/andulla-raza.jpg"
+            alt="Portrait of Abdulla Raza, Data Analyst"
+            class="hero-portrait"
+            id="heroPortrait"
+          />
+          <div class="portrait-vignette" aria-hidden="true"></div>
+        </div>
+
+        <!-- Floating right crimson manifesto card -->
+        <article class="hero-float-card card-right-crimson" data-depth="0.32" id="heroCardCrimson">
+          <div class="crimson-badge">DATA ANALYST</div>
+          <h2 class="crimson-title">RAW DATA<br />TO CLEAR<br />INSIGHTS</h2>
+          <div class="crimson-footer">SQL · POWER BI · PYTHON · EXCEL</div>
+        </article>
+
+        <!-- Floating far-right dark metric card -->
+        <article class="hero-float-card card-right-dark" data-depth="0.16" id="heroCardDark">
+          <div class="card-micro-dark">LEETCODE SQL50</div>
+          <div class="card-kpi-dark">500+</div>
+          <p class="card-sub-dark">Coding &amp; SQL problems solved</p>
+        </article>
+      </div>
+
+      <!-- Bottom-left Hero Headline & CTA -->
+      <div class="hero-bottom">
+        <div class="hero-copy">
+          <p class="hero-eyebrow" id="heroEyebrow">HI, I'M ABDULLA RAZA · BENGALURU, INDIA</p>
+          <h1 class="hero-headline">
+            <span id="heroRoleTitle">Data Analyst</span><br />
+            <span class="italic-accent" id="heroRoleSubtitle">SQL · Power BI · Python</span>
+          </h1>
+          <div class="hero-actions">
+            <a href="#work" class="pill-cta">
+              <span>Explore My Projects</span>
+              <span class="pill-arrow" aria-hidden="true">→</span>
+            </a>
+            <button class="hero-follow-btn" id="heroFollowBtn" type="button">
+              + Follow for Project Alerts
+            </button>
+            <a href="#labs" class="ghost-link">Interactive Rapido &amp; SQL Labs</a>
+            <a href="https://github.com/abdullaraza96-tech" target="_blank" rel="noopener noreferrer" class="ghost-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/abdulla-raza-0b84191ba" target="_blank" rel="noopener noreferrer" class="ghost-link">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="hero-scroll-hint" aria-hidden="true">
+          <span>SCROLL TO EXPLORE</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. RADIAL TELEMETRY ARCH -->
+    <section class="telemetry-section" id="telemetry">
+      <div class="radial-stage">
+        <svg class="radial-connectors" viewBox="0 0 1200 720" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="255" y1="165" x2="465" y2="275" class="connector-line" />
+          <line x1="945" y1="165" x2="735" y2="275" class="connector-line" />
+          <line x1="255" y1="545" x2="465" y2="445" class="connector-line" />
+          <line x1="945" y1="545" x2="735" y2="445" class="connector-line" />
+          <circle cx="465" cy="275" r="4" class="connector-dot" />
+          <circle cx="735" cy="275" r="4" class="connector-dot" />
+          <circle cx="465" cy="445" r="4" class="connector-dot" />
+          <circle cx="735" cy="445" r="4" class="connector-dot" />
+        </svg>
+
+        <div class="radial-metrics-grid" id="radialMetricsGrid"></div>
+
+        <div class="central-arch-card" id="centralArchCard">
+          <span class="arch-eyebrow">ANALYTICAL APPROACH</span>
+          <h2 class="arch-quote">
+            Numbers that<br />explain the<br /><em>business</em>
+          </h2>
+          <p class="arch-body">
+            From raw CSV cleaning in Pandas and window-function SQL to 3-page Power BI
+            dashboards, I turn messy data into clear operational answers.
+          </p>
+          <div class="arch-signature" id="archSignature">Abdulla Raza</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKY-BLUE EDITORIAL ABOUT -->
+    <section class="about-section" id="about">
+      <div class="about-container">
+        <div class="about-portrait-col">
+          <div class="about-circle-frame">
+            <img
+              src="assets/andulla-raza.jpg"
+              alt="Abdulla Raza circular studio portrait"
+              class="about-circle-img"
+            />
+          </div>
+        </div>
+
+        <div class="about-copy-col">
+          <span class="section-eyebrow-dark">SUMMARY · BENGALURU, KARNATAKA</span>
+          <h2 class="about-statement" id="aboutStatement">
+            I'm Abdulla Raza, an entry-level Data Analyst turning raw data through cleaning, EDA, and KPI dashboards into
+            <em>clear, actionable</em> business answers — using SQL, Power BI, Python, and Excel.
+          </h2>
+          <div class="about-highlights" id="aboutHighlights"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PER-PROJECT 3D ARCHED DOORWAY VAULT -->
+    <section class="portal-section" id="portal">
+      <div class="portal-sticky portal-vault-wrap">
+        <div class="portal-header-row">
+          <div>
+            <div class="portal-label">ENTER EACH PROJECT DOOR</div>
+            <h2 class="portal-heading">Open a door to <em>step inside</em> the project</h2>
+          </div>
+          <button class="portal-toggle-btn" id="portalToggleBtn" type="button">
+            Open All Doors
+          </button>
+        </div>
+
+        <div class="project-doors-grid" id="projectDoorsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. 3D PERSPECTIVE WORK CAROUSEL + DYNAMIC PROJECT STUDIO -->
+    <section class="work-section" id="work">
+      <div class="work-header">
+        <div>
+          <span class="section-eyebrow-light">PROJECTS &amp; PORTFOLIO VAULT</span>
+          <h2 class="work-heading">Built Projects &amp; <em>Case Studies</em></h2>
+          <p class="work-subnote">
+            Click <strong>+ Add Project</strong> anytime to insert new dashboards, SQL analyses, or Python projects directly into this showcase.
+          </p>
+        </div>
+
+        <div class="carousel-controls">
+          <button class="add-project-cta" id="openAddProjectBtn" type="button">
+            + Add Project
+          </button>
+          <button class="carousel-auto-btn is-playing" id="workAutoBtn" type="button" aria-pressed="true" title="Toggle auto-rotation">
+            Auto: ON
+          </button>
+          <button class="carousel-btn" id="workPrevBtn" type="button" aria-label="Previous project">←</button>
+          <span class="carousel-counter" id="workCounter">01 / 04</span>
+          <button class="carousel-btn" id="workNextBtn" type="button" aria-label="Next project">→</button>
+        </div>
+      </div>
+
+      <div class="carousel-stage" id="carouselStage">
+        <div class="carousel-track" id="carouselTrack"></div>
+        <div class="carousel-floor-sheen" aria-hidden="true"></div>
+      </div>
+
+      <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Select project slide"></div>
+
+      <!-- Direct Project Quick-Jump Strip -->
+      <div class="project-quick-jump" id="projectQuickJumpWrap">
+        <div class="quick-jump-header">
+          <span class="quick-jump-label">DIRECT PROJECT JUMP · CLICK ANY PROJECT TO GO STRAIGHT TO IT</span>
+        </div>
+        <div class="quick-jump-grid" id="projectQuickJump"></div>
+      </div>
+    </section>
+
+    <!-- 6. CORE ANALYTICS LABS (RAPIDO POWER BI + SQL + PANDAS EDA) -->
+    <section class="labs-section" id="labs">
+      <div class="labs-container">
+        <div class="labs-left">
+          <span class="section-eyebrow-light">INTERACTIVE WORKBENCH</span>
+          <div class="lab-tabs" id="labTabs" role="tablist" aria-label="Interactive Analytics Labs"></div>
+
+          <div class="lab-copy" id="labCopy">
+            <span class="lab-badge" id="labBadge">PROJECT 01 · POWER BI + PANDAS</span>
+            <h2 class="lab-title" id="labTitle">Rapido Ride-Booking Dashboard</h2>
+            <p class="lab-tagline" id="labTagline">
+              Interactive replica of my 3-page Power BI &amp; Pandas analysis (₹50K revenue, 42% cancellation insight).
+            </p>
+            <p class="lab-desc" id="labDesc"></p>
+            <div class="lab-stack" id="labStack"></div>
+          </div>
+        </div>
+
+        <div class="labs-right">
+          <div class="lab-window" id="labWindow">
+            <div class="lab-window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="window-title" id="labWindowTitle">rapido.dataanalyticshub.cv</span>
+              <span class="window-pill">INTERACTIVE</span>
+            </div>
+            <div class="lab-window-body" id="labWindowBody"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. INTERACTIVE PHYSICS SKILLS ("The stack, in your hands") -->
+    <section class="skills-section" id="skills">
+      <div class="skills-header">
+        <div>
+          <span class="section-eyebrow-dark">RESUME SKILLS ARSENAL</span>
+          <h2 class="skills-heading">The stack, <em>in your hands</em></h2>
+        </div>
+
+        <div class="skills-filters" id="skillsFilters" role="tablist" aria-label="Filter skills">
+          <button class="filter-pill is-active" data-cat="All" type="button">All</button>
+          <button class="filter-pill" data-cat="SQL & Databases" type="button">SQL &amp; Logic</button>
+          <button class="filter-pill" data-cat="BI & Reporting" type="button">Power BI &amp; Excel</button>
+          <button class="filter-pill" data-cat="Python & Stats" type="button">Python &amp; Stats</button>
+          <button class="filter-pill" data-cat="Tools" type="button">Tools</button>
+        </div>
+      </div>
+
+      <p class="skills-hint">
+        Drag, toss, or hover over any bubble — click a skill to inspect how I apply it from my resume.
+      </p>
+
+      <div class="physics-arena" id="physicsArena"></div>
+
+      <div class="skill-inspector" id="skillInspector" aria-live="polite">
+        <span class="inspector-badge" id="inspectorLevel">LeetCode SQL50</span>
+        <strong id="inspectorName">SQL</strong>
+        <span id="inspectorDetail">Joins, Aggregations, Subqueries, Window Functions (ROW_NUMBER, RANK, LAG).</span>
+      </div>
+    </section>
+
+    <!-- 8. SKY-BLUE EDUCATION TRANSITION + DARK TRAINING & ACHIEVEMENTS -->
+    <section class="journey-section" id="journey">
+      <div class="education-band">
+        <span class="edu-eyebrow" id="eduEyebrow">EDUCATION</span>
+        <h2 class="edu-degree" id="eduDegree">B.A. — Maharana Pratap College, Mohania, Bihar</h2>
+        <p class="edu-subtitle" id="eduSubtitle">
+          Bachelor of Arts · Followed by 8 Months Intensive Data Analytics Specialization
+        </p>
+        <span class="edu-period" id="eduPeriod">Sep 2020 — Aug 2023</span>
+      </div>
+
+      <div class="recognition-band">
+        <div class="recognition-top">
+          <span class="section-eyebrow-light">TRAINING · CERTIFICATION · ACHIEVEMENTS</span>
+          <h2 class="recognition-heading">The numbers, <em>and the paper</em></h2>
+        </div>
+
+        <div class="recognition-grid">
+          <div class="recognition-count-col">
+            <div class="giant-count" id="recognitionCount">5</div>
+            <div class="giant-count-label" id="recognitionSubtitle">verified certificates &amp; milestones</div>
+          </div>
+
+          <ul class="recognition-list" id="recognitionList"></ul>
+        </div>
+
+        <!-- Verified Certificates Visual Showcase -->
+        <div class="verified-certs-showcase" id="verifiedCertShowcase">
+          <div class="verified-certs-head">
+            <span class="section-eyebrow-light" style="margin-bottom: 6px;">AUTHENTICATED CREDENTIALS</span>
+            <p class="verified-certs-sub">Click either certificate below to inspect full details or verify live on HackerRank.</p>
+          </div>
+          <div class="verified-certs-grid" id="verifiedCertGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. EDITORIAL FOOTER & CONTACT -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <span class="section-eyebrow-light">OPEN FOR DATA ANALYST &amp; BUSINESS ANALYST ROLES</span>
+          <h2 class="footer-cta-title">
+            Ready to bring SQL, Power BI &amp; Python<br />to <em>your analytics team.</em>
+          </h2>
+          <p class="footer-contact-meta">
+            Bengaluru, Karnataka · +91-9771303958 · abdullaraza96@gmail.com
+          </p>
+        </div>
+
+        <div class="footer-actions">
+          <button class="pill-cta" id="footerContactBtn" type="button">
+            <span>Contact Abdulla Raza</span>
+            <span class="pill-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="copy-email-btn" id="copyEmailBtn" type="button">
+            abdullaraza96@gmail.com · Copy
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-brand">
+          <span class="brand-mark">raza.</span>
+          <span class="footer-note" id="footerCopyright">
+            © 2026 Abdulla Raza · Bengaluru, Karnataka
+          </span>
+        </div>
+
+        <div class="footer-links">
+          <a href="https://dataanalyticshub.cv" target="_blank" rel="noopener noreferrer">dataanalyticshub.cv</a>
+          <a href="https://www.linkedin.com/in/abdulla-raza-0b84191ba" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/abdullaraza96-tech" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="#work">Projects</a>
+          <a href="#labs">Labs</a>
+          <a href="#hero">Top ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="caseModal" hidden aria-modal="true" role="dialog" aria-labelledby="caseModalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="caseModalClose" type="button" aria-label="Close modal">✕</button>
+      <span class="modal-eyebrow" id="caseModalCategory"></span>
+      <h3 class="modal-title" id="caseModalTitle"></h3>
+      <div class="modal-metric-pill" id="caseModalMetric"></div>
+      <div class="modal-thumb-wrap" id="caseModalThumbWrap" hidden>
+        <img id="caseModalThumb" alt="Project dashboard preview" />
+      </div>
+      <p class="modal-summary" id="caseModalSummary"></p>
+      <h4 class="modal-subhead">Key Findings &amp; Outcomes</h4>
+      <ul class="modal-outcomes" id="caseModalOutcomes"></ul>
+      <div class="modal-stack" id="caseModalStack"></div>
+      <div class="modal-ext-links" id="caseModalLinks"></div>
+      <div class="modal-manage-bar" id="caseModalManage" hidden>
+        <button class="mini-action-btn" id="editCustomProjectBtn" type="button">Edit Project</button>
+        <button class="mini-action-btn danger" id="deleteCustomProjectBtn" type="button">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADD / EDIT PROJECT STUDIO MODAL -->
+  <div class="modal-backdrop" id="projectManagerModal" hidden aria-modal="true" role="dialog" aria-labelledby="pmModalTitle">
+    <div class="modal-card modal-card-wide">
+      <button class="modal-close" id="pmModalClose" type="button" aria-label="Close project studio">✕</button>
+      <span class="modal-eyebrow">PROJECT STUDIO · AUTO-SAVED IN BROWSER</span>
+      <h3 class="modal-title" id="pmModalTitle">Add a New Analytics Project</h3>
+      <p class="modal-summary">
+        Upload a dashboard screenshot, add your GitHub or Power BI link, and list your key findings. Your new project appears live inside the 3D carousel.
+      </p>
+
+      <form class="contact-form" id="projectForm">
+        <input type="hidden" name="projectId" id="pmProjectId" />
+
+        <div class="form-row-2">
+          <label>
+            <span>Project Title *</span>
+            <input type="text" name="title" id="pmTitle" placeholder="e.g., E-Commerce Sales & Cohort Dashboard" required />
+          </label>
+          <label>
+            <span>Category / Tools *</span>
+            <input type="text" name="category" id="pmCategory" placeholder="e.g., SQL · POWER BI" required />
+          </label>
+        </div>
+
+        <div class="form-row-2">
+          <label>
+            <span>Headline Metric *</span>
+            <input type="text" name="metric" id="pmMetric" placeholder="e.g., ₹2.4L Revenue · 18% Lift" required />
+          </label>
+          <label>
+            <span>Card Theme</span>
+            <select name="theme" id="pmTheme">
+              <option value="navy">Midnight Navy</option>
+              <option value="crimson">Crimson Dark</option>
+              <option value="cream">Warm Cream</option>
+              <option value="vermilion">Vermilion Accent</option>
+              <option value="slate">Deep Slate</option>
+            </select>
+          </label>
+        </div>
+
+        <label>
+          <span>Short Summary *</span>
+          <textarea name="summary" id="pmSummary" rows="2" placeholder="One concise paragraph describing the dataset, analysis, and dashboard..." required></textarea>
+        </label>
+
+        <label>
+          <span>Key Findings / Bullet Outcomes (one per line)</span>
+          <textarea name="outcomes" id="pmOutcomes" rows="3" placeholder="Cleaned 50,000+ rows in SQL & Pandas&#10;Built 4-page Power BI DAX dashboard&#10;Identified top region & churn bottleneck"></textarea>
+        </label>
+
+        <div class="form-row-2">
+          <label>
+            <span>Skills / Tech Stack (comma-separated)</span>
+            <input type="text" name="stack" id="pmStack" placeholder="SQL, Power BI, DAX, Python, Excel" />
+          </label>
+          <label>
+            <span>GitHub Repo URL (optional)</span>
+            <input type="url" name="githubUrl" id="pmGithubUrl" placeholder="https://github.com/abdullaraza96-tech/..." />
+          </label>
+        </div>
+
+        <div class="form-row-2">
+          <label>
+            <span>Live Dashboard / Report URL (optional)</span>
+            <input type="url" name="liveUrl" id="pmLiveUrl" placeholder="https://app.powerbi.com/..." />
+          </label>
+          <label>
+            <span>Dashboard Screenshot / Thumbnail (optional)</span>
+            <input type="file" id="pmThumbFile" accept="image/*" />
+          </label>
+        </div>
+
+        <div class="pm-thumb-preview" id="pmThumbPreview" hidden>
+          <img id="pmThumbPreviewImg" alt="Selected project preview" />
+          <button type="button" class="mini-action-btn" id="pmClearThumbBtn">Remove Image</button>
+        </div>
+
+        <div class="pm-actions-bar">
+          <button class="pill-cta" type="submit" id="pmSubmitBtn">
+            <span>Save Project to Portfolio</span>
+            <span class="pill-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="mini-action-btn" type="button" id="exportProjectsBtn" title="Download JSON backup of your custom projects">
+            Export Projects JSON
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- CONTACT MODAL -->
+  <div class="modal-backdrop" id="contactModal" hidden aria-modal="true" role="dialog" aria-labelledby="contactModalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="contactModalClose" type="button" aria-label="Close contact dialog">✕</button>
+      <span class="modal-eyebrow">BENGALURU · +91-9771303958</span>
+      <h3 class="modal-title" id="contactModalTitle">Connect with Abdulla Raza</h3>
+      <p class="modal-summary">
+        Looking for a Data Analyst or Business Analyst skilled in SQL, Power BI, Python, and Excel? Reach out directly or send an inquiry below.
+      </p>
+
+      <div class="modal-ext-links" style="margin-bottom: 18px;">
+        <a class="ext-link-pill" href="mailto:abdullaraza96@gmail.com">abdullaraza96@gmail.com</a>
+        <a class="ext-link-pill" href="tel:+919771303958">+91-9771303958</a>
+        <a class="ext-link-pill" href="https://www.linkedin.com/in/abdulla-raza-0b84191ba" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="ext-link-pill" href="https://github.com/abdullaraza96-tech" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <label>
+          <span>Your Name</span>
+          <input type="text" name="name" placeholder="e.g., Hiring Manager / Recruiter" required />
+        </label>
+        <label>
+          <span>Work Email</span>
+          <input type="email" name="email" placeholder="name@company.com" required />
+        </label>
+        <label>
+          <span>Inquiry Type</span>
+          <select name="scope">
+            <option>Data Analyst Role (Full-Time)</option>
+            <option>Business Analyst Role (Full-Time)</option>
+            <option>Power BI / SQL Freelance Project</option>
+            <option>Interview Scheduling</option>
+          </select>
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="3" placeholder="Share role details or project requirements..." required></textarea>
+        </label>
+        <button class="pill-cta form-submit" type="submit">
+          <span>Send Message</span>
+          <span class="pill-arrow" aria-hidden="true">→</span>
+        </button>
+      </form>
+      <div class="form-success" id="formSuccess" hidden>
+        Message captured! You can also email directly at <strong>abdullaraza96@gmail.com</strong> or call <strong>+91-9771303958</strong>.
+      </div>
+    </div>
+  </div>
+
+  <!-- FOLLOW MODAL -->
+  <div class="modal-backdrop" id="followModal" hidden aria-modal="true" role="dialog" aria-labelledby="followModalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="followModalClose" type="button" aria-label="Close follow dialog">✕</button>
+      <span class="modal-eyebrow">FOLLOWER ALERTS · INSTANT PROJECT UPDATES</span>
+      <h3 class="modal-title" id="followModalTitle">Follow Abdulla Raza</h3>
+      <p class="modal-summary" id="followModalDesc">
+        Get notified automatically whenever Abdulla Raza publishes a new SQL, Power BI, Python, or Excel analytics project.
+      </p>
+
+      <div class="follow-status-banner" id="followStatusBanner" hidden>
+        <div>
+          <strong id="followActiveName"></strong>
+          <div class="follow-active-email" id="followActiveEmail"></div>
+        </div>
+        <button class="mini-action-btn danger" id="unfollowBtn" type="button">Unfollow</button>
+      </div>
+
+      <form class="contact-form" id="followForm">
+        <label>
+          <span>Your Name *</span>
+          <input type="text" id="followNameInput" placeholder="e.g., Priya Verma" required />
+        </label>
+        <label>
+          <span>Email Address *</span>
+          <input type="email" id="followEmailInput" placeholder="priya@company.com" required />
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="followBrowserCheck" checked />
+          <span>Enable instant browser &amp; in-app notifications when a new project goes live</span>
+        </label>
+        <button class="pill-cta form-submit" type="submit" id="followSubmitBtn">
+          <span>Follow &amp; Enable Alerts</span>
+          <span class="pill-arrow" aria-hidden="true">→</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- NOTIFICATIONS & FOLLOWER DISPATCH CENTER MODAL -->
+  <div class="modal-backdrop" id="notifModal" hidden aria-modal="true" role="dialog" aria-labelledby="notifModalTitle">
+    <div class="modal-card modal-card-wide">
+      <button class="modal-close" id="notifModalClose" type="button" aria-label="Close notifications">✕</button>
+      <span class="modal-eyebrow">REAL-TIME PROJECT ALERTS</span>
+      <div class="notif-modal-head">
+        <h3 class="modal-title" id="notifModalTitle" style="margin: 6px 0 0;">Notifications &amp; Followers</h3>
+        <button class="mini-action-btn" id="markAllReadBtn" type="button">Mark all read</button>
+      </div>
+
+      <div class="notif-tabs" role="tablist">
+        <button class="lab-tab is-active" id="notifTabAlerts" data-ntab="alerts" type="button">Project Alerts</button>
+        <button class="lab-tab" id="notifTabFollowers" data-ntab="followers" type="button">Followers (<span id="notifTabFollowerCount">0</span>)</button>
+      </div>
+
+      <div id="notifAlertsPane" class="notif-list"></div>
+      <div id="notifFollowersPane" class="notif-list" hidden></div>
+    </div>
+  </div>
+
+  <!-- CERTIFICATE VERIFICATION MODAL -->
+  <div class="modal-backdrop" id="certModal" hidden aria-modal="true" role="dialog" aria-labelledby="certModalTitle">
+    <div class="modal-card modal-card-wide">
+      <button class="modal-close" id="certModalClose" type="button" aria-label="Close certificate viewer">✕</button>
+      <span class="modal-eyebrow" id="certModalEyebrow">VERIFIED CREDENTIAL</span>
+      <h3 class="modal-title" id="certModalTitle">Certificate</h3>
+      <div class="cert-viewer-stage" id="certViewerStage"></div>
+      <div class="cert-facts-grid" id="certFactsGrid"></div>
+      <div class="modal-ext-links" id="certModalActions"></div>
+    </div>
+  </div>
+
+  <!-- TOAST REGION -->
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

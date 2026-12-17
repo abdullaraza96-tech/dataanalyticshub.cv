@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: dataanalyticshub-cv
+    runtime: python
+    buildCommand: "python --version"
+    startCommand: "python server.py"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.0
